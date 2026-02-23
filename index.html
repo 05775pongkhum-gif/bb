@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>Teachable Machine Image Model</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🤖 Teachable Machine Image Classification</h1>
+    <p>กดปุ่ม Start เพื่อเปิดกล้องและทำนายภาพ</p>
+
+    <button id="startBtn">▶ Start Camera</button>
+    <button id="stopBtn">⏹ Stop Camera</button>
+
+    <div class="camera-box">
+        <div id="webcam-container"></div>
+    </div>
+
+    <div class="result-box">
+        <h2>ผลการทำนาย</h2>
+        <div id="label-container"></div>
+    </div>
+</div>
+
+<!-- TensorFlow & Teachable Machine -->
+<script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest/dist/tf.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@latest/dist/teachablemachine-image.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
